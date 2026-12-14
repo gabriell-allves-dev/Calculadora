@@ -1,4 +1,4 @@
-# 🧮 Calculadora em Python
+# 🐍 Calculadora em Python
 
 Uma calculadora simples desenvolvida em Python para praticar lógica de programação.
 
