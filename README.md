@@ -30,3 +30,10 @@ Projeto desenvolvido para praticar conceitos básicos de Python, como:
 - Conversão de tipos (`int`).
 - Estruturas condicionais (`if` e `elif`).
 - Operações matemáticas.
+
+## 👨‍💻 Autor
+Desenvolvido por: **Gabriel Alves**.
+GitHub: [@gabriell-allves-dev](https://github.com/gabriell-allves-dev) 
+
+---
+⭐ Se este projeto foi útil, considere deixar uma estrela no repositório!
